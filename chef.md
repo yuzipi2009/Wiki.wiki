@@ -1,11 +1,3 @@
----
-layout: post
-title: "chef之cookbook绝对简明手册"
-date: 2012-12-28 21:09
-comments: true
-categories: linux
----
-
 
 ### 1:楔子：
 
